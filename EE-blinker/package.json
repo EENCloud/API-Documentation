@@ -7,7 +7,7 @@
     "request": "~2.88.0",
     "router": "~0.6.2",
     "serialport": "^7.1.1",
-    "socket.io": "~0.9.14",
+    "socket.io": "~1.0.1",
     "underscore": "~1.4.4"
   },
   "scripts": {
